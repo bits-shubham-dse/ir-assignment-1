@@ -1,0 +1,6 @@
+topic,note
+ranking,Learning to rank uses labeled query document pairs.
+indexing,Inverted indexes support fast Boolean retrieval.
+evaluation,nDCG accounts for graded relevance and rank position.
+tolerance,Edit distance helps correct spelling mistakes in queries.
+phrases,Positional indexes verify exact phrase adjacency.

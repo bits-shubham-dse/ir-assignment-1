@@ -1,0 +1,1 @@
+Wildcard queries contain special characters such as * or ?. They support prefix, suffix, and infix matching. Permuterm indexes and k-gram indexes help answer wildcards efficiently over large dictionaries.

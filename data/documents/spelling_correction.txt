@@ -1,0 +1,1 @@
+Spelling correction suggests dictionary terms close to a misspelled query. Edit distance, k-gram overlap, and noisy channel models are common techniques. Correction improves usability of search systems.

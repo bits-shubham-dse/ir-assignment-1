@@ -1,0 +1,1 @@
+A binary search tree stores ordered keys with left and right children. Average search is logarithmic for random insertions, but skewed trees degrade to linear time. Balanced variants keep height logarithmic.

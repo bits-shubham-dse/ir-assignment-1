@@ -1,0 +1,1 @@
+BM25 is a probabilistic ranking function using term frequency saturation and document length normalization. It remains a strong lexical baseline and is widely used in production search systems.

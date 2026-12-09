@@ -1,0 +1,1 @@
+Language modeling approaches to IR estimate the probability that a document language model generates the query. Query likelihood and KL divergence ranking are common formulations.

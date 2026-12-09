@@ -1,0 +1,1 @@
+Near-duplicate detection identifies pages with similar content. Fingerprinting and shingling techniques reduce index bloat and improve result diversity.

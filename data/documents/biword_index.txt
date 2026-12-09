@@ -1,0 +1,1 @@
+A biword index stores consecutive term pairs as index keys. Phrase queries of length two map directly to a single biword lookup. Longer phrases may create false positives because biword pairs can match without exact phrase contiguity.

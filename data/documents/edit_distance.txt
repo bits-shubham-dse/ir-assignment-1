@@ -1,0 +1,1 @@
+Levenshtein edit distance counts insertions, deletions, and substitutions needed to transform one string into another. It is a foundation of spelling correction and approximate string matching in IR.

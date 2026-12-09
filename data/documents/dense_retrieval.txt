@@ -1,0 +1,1 @@
+Dense retrieval encodes queries and documents into continuous vectors. Similarity search replaces exact term matching. Hybrid systems combine dense and sparse signals for robustness.

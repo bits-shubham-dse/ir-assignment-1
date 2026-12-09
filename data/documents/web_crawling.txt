@@ -1,0 +1,1 @@
+Web crawlers discover and download pages by following links. Politeness, duplicate detection, and freshness policies are essential. Crawl frontiers prioritize URLs expected to yield valuable content.

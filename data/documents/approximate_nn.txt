@@ -1,0 +1,1 @@
+Approximate nearest neighbor indexes such as HNSW and IVF accelerate dense retrieval at scale. They trade a small recall loss for large latency gains.

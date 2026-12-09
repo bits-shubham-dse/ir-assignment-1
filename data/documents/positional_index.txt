@@ -1,0 +1,1 @@
+A positional index stores the positions of each term within documents. This supports phrase queries and proximity search. Positional indexes are larger than simple inverted indexes but more accurate for multi-word phrases.

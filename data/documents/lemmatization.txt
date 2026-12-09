@@ -1,0 +1,1 @@
+Lemmatization maps words to their dictionary lemma using vocabulary and morphological analysis. It is slower than stemming but usually produces linguistically valid forms. Lemmatization often yields better semantic coherence.

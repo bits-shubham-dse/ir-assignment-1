@@ -1,0 +1,1 @@
+Cross-lingual IR retrieves documents in a language different from the query. Approaches include translation, multilingual embeddings, and pivot languages.

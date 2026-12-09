@@ -1,0 +1,1 @@
+Learning to rank trains machine learning models on features of query-document pairs. Pointwise, pairwise, and listwise losses optimize different notions of ranking quality.

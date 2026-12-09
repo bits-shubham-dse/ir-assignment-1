@@ -1,0 +1,1 @@
+Session-aware search models sequences of queries and clicks. Context from earlier interactions can disambiguate intent and improve ranking for exploratory search.

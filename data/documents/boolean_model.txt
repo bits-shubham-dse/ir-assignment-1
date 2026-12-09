@@ -1,0 +1,1 @@
+The Boolean retrieval model uses Boolean algebra to match documents with queries. Documents are represented as sets of terms. Queries combine terms with AND, OR, and NOT. The model is precise but does not rank documents by relevance strength.

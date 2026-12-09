@@ -1,0 +1,1 @@
+TF-IDF combines term frequency with inverse document frequency. Rare terms receive higher weight because they are more discriminative. TF-IDF is widely used for ranking in classical IR systems and as a baseline feature for learning to rank.

@@ -1,0 +1,1 @@
+PageRank scores pages using the web link graph. A page is important if important pages link to it. The random surfer model underpins the classic PageRank formulation.

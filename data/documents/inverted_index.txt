@@ -1,0 +1,1 @@
+An inverted index maps each term to a posting list of documents containing that term. It enables fast Boolean and ranked retrieval. Postings may store document frequency, term frequency, and positional information for phrase queries.

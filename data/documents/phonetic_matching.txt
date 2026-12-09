@@ -1,0 +1,1 @@
+Phonetic algorithms such as Soundex encode words by pronunciation patterns. They help match names that sound alike but are spelled differently. Phonetic matching is useful for people search and noisy queries.

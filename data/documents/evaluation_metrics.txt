@@ -1,0 +1,1 @@
+IR evaluation uses precision, recall, F-measure, MAP, and nDCG. Test collections provide queries, documents, and relevance judgments. Offline metrics complement online click and satisfaction signals.

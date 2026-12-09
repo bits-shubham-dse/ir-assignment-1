@@ -1,0 +1,1 @@
+Neural IR uses dense embeddings and transformers to match queries and documents semantically. Dual encoders enable fast approximate nearest neighbor search. Cross-encoders rerank candidates with higher accuracy.

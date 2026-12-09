@@ -1,0 +1,1 @@
+Faceted search lets users refine results by structured attributes such as category, price, or date. Facets are often computed from inverted indexes over metadata fields.

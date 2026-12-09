@@ -1,0 +1,1 @@
+Query expansion adds related terms to the original query to improve recall. Sources include thesauri, word embeddings, and co-occurrence statistics. Careless expansion can introduce topic drift.

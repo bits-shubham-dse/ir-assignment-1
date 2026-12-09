@@ -1,0 +1,1 @@
+Index compression reduces posting-list storage using gap encoding, variable-byte codes, and Elias codes. Smaller indexes improve cache locality and query latency.

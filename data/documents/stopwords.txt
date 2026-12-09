@@ -1,0 +1,1 @@
+Stop words are extremely common words such as the, is, and of. Removing stop words reduces index size and can improve precision for some tasks. In phrase search and sentiment analysis, stop words may still be informative.

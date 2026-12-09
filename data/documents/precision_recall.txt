@@ -1,0 +1,1 @@
+Precision is the fraction of retrieved documents that are relevant. Recall is the fraction of relevant documents that are retrieved. There is often a trade-off between precision and recall.

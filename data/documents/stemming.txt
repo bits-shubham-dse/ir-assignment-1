@@ -1,0 +1,1 @@
+Stemming reduces words to a crude root form by chopping endings. The Porter stemmer is a classic English stemmer. Stemming increases recall but may conflate unrelated words, harming precision.

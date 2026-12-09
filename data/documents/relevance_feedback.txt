@@ -1,0 +1,1 @@
+Relevance feedback updates a query using documents marked relevant or non-relevant by the user. Rocchio feedback is a classic vector-space method. Pseudo-relevance feedback assumes top results are relevant.

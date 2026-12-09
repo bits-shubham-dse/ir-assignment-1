@@ -1,0 +1,1 @@
+In the vector space model, documents and queries are vectors in a high-dimensional term space. Similarity is often measured with cosine similarity. Term weighting schemes such as TF-IDF improve discrimination among documents.

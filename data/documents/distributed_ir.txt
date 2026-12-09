@@ -1,0 +1,1 @@
+Distributed IR partitions documents or terms across machines. Broker architectures scatter queries and gather partial results. Consistency and load balancing are critical.

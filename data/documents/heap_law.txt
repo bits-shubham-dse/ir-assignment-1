@@ -1,0 +1,1 @@
+Heaps law models vocabulary growth as a power function of collection size. As more documents are added, new unique terms appear at a decreasing rate. Heaps law guides memory planning for dictionaries.

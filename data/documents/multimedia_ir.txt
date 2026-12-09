@@ -1,0 +1,1 @@
+Multimedia IR retrieves images, audio, and video using content features and metadata. Multimodal models align text queries with visual or acoustic representations.

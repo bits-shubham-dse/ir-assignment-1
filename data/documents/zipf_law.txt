@@ -1,0 +1,1 @@
+Zipf law states that term frequency is inversely proportional to rank. A few terms are very frequent while most terms are rare. This skew motivates stopword lists and compressed posting representations.

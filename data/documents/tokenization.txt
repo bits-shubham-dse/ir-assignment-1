@@ -1,0 +1,1 @@
+Tokenization splits text into units called tokens. Challenges include punctuation, hyphenated words, numbers, URLs, and language-specific scripts. Tokenization choices strongly affect recall and precision of retrieval.

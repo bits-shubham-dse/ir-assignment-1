@@ -1,0 +1,1 @@
+A k-gram index maps character k-grams to terms containing them. It supports wildcard queries and candidate generation for spelling correction. Trigrams are a frequent practical choice.

@@ -1,0 +1,1 @@
+B-Trees are multiway search trees optimized for block storage. High fan-out keeps tree height small. Databases and search engines use B-Trees or variants for dictionary and posting-list metadata.
