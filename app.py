@@ -6,7 +6,7 @@ End-to-end Streamlit IR system: preprocess, index, phrase query, trees, tolerant
 from __future__ import annotations
 
 from pathlib import Path
-
+import nltk
 import pandas as pd
 import streamlit as st
 
@@ -25,6 +25,12 @@ DATA_DIR = Path(__file__).parent / "data" / "documents"
 
 st.set_page_config(page_title="IR Assignment 1 — End-to-End Retrieval", layout="wide")
 
+@st.cache_resource(show_spinner="Downloading NLTK data")
+def ensure_nltk_data() -> bool:
+    for pkg in ("punkt", "punkt_tab", "stopwords", "wordnet", "omw-1.4"):
+        nltk.download(pkg, quiet=True)
+
+ensure_nltk_data()
 
 # -------------------- helpers --------------------
 

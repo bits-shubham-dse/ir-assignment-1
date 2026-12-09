@@ -52,6 +52,10 @@ class Preprocessor:
 
     def tokenize(self, text: str) -> List[str]:
         # Keep hyphenated forms initially; punctuation stripped via word_tokenize
+        try:
+            tokens = word_tokenize(text)
+        except LookupError:
+            tokens = re.findall(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*", text)
         return [t for t in word_tokenize(text) if re.search(r"[A-Za-z0-9]", t)]
 
     def handle_hyphens(self, tokens: Sequence[str]) -> List[str]:
