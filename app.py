@@ -107,6 +107,9 @@ tolerant_query = st.sidebar.text_input(
 
 st.title("End-to-End Information Retrieval System")
 st.write(
+    "Assignment-1 : Group 26 "
+)
+st.write(
     "Upload a document collection, inspect preprocessing and indexes, run phrase and "
     "tolerant queries, and compare BST vs B-Tree dictionary search — all from this UI."
 )
